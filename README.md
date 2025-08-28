@@ -1,11 +1,23 @@
 
 # Garbage Tracker (Buenaventura)
+PARTICIPANTES:
+Cristina Escobar Sandoval
+Angela Maria Duran
+Jannier Castillo
 
 Aplicación móvil en **React Native (Expo)** que simula en tiempo real el recorrido de los carros de basura por barrios de Buenaventura, con roles:
 - Invitado: ve todos los vehículos.
 - Usuario registrado: selecciona un barrio y ve su vehículo asignado.
 - Superusuario: registra vehículos/conductores y asigna barrios y horarios.
 
+## Clonar el proyecto
+
+1. Abre una terminal y ejecuta:
+   ```bash
+   git clone https://github.com/tina-1215/seminario-act-2.git
+2. Ingresa a la carpeta del proyecto:
+   ```bash
+      cd seminario-act-2
 ## Ejecutar
 
 1. Instala Node.js LTS.
@@ -14,7 +26,7 @@ Aplicación móvil en **React Native (Expo)** que simula en tiempo real el recor
    ```bash
    npm install
    npm run start
-   ```
+   
 4. Abre la app **Expo Go** en tu celular y escanea el QR, o ejecuta en emulador Android/iOS.
 
 ## Superusuario demo
